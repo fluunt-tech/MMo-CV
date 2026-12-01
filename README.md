@@ -4,7 +4,7 @@ Responsive English consultancy portfolio based on the supplied biography. Plain 
 
 Run `npm start` from this directory with Node.js 18+. Default port: 3000; override with `PORT`. The same files work as a static site on GitHub Pages.
 
-The layout uses large editorial headings, an original inline SVG perspective diagram, three expandable service cards, a four-step approach, a biography and collaboration formats. All assets are local; no external fonts, tracking, or third-party requests are used.
+The layout uses a coral split hero, an original inline SVG perspective diagram, three compact expandable service rows, rounded colour-field transitions, a four-step approach, a biography and collaboration formats. The visual refinement follows direct inspection of Changeist while retaining Maria’s own text and artwork. All assets are local; no external fonts, tracking, or third-party requests are used.
 
 Service and partner descriptions use native disclosure elements. Mobile navigation supports keyboard access, Escape, closing after navigation, outside clicks and viewport changes. Reduced-motion preferences are respected.
 
