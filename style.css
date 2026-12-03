@@ -33,3 +33,7 @@ body{background:var(--ink)}header{background:var(--coral);border-color:#303d4526
 .transition-to-biography{background:var(--biography)}
 .transition-to-coral{background:var(--coral)}
 @media print{.section-transition{background:transparent}}
+
+/* Warm cream canvas outside the centred page on wide screens. */
+:root{--canvas:#faf8f0}
+html{background:var(--canvas)}
